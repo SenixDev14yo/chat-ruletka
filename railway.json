@@ -1,0 +1,10 @@
+{
+  "deploy": {
+    "numNodes": 1,
+    "build": {
+      "cmd": "npm install && cd frontend && npm install && npm run build",
+      "dist": "frontend/dist"
+    },
+    "start": "node server.js"
+  }
+}
