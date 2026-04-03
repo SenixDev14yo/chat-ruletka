@@ -5,6 +5,6 @@
       "cmd": "npm install && cd frontend && npm install && npm run build",
       "dist": "frontend/dist"
     },
-    "start": "node server.js"
+    "start": "PORT=8080 node server.js"
   }
 }
